@@ -8,5 +8,6 @@ This journal records every step of the project, in order: the commands I ran, wh
 2. [**Creating the project files**](creating-the-project-files.md): the README and the docs folders, with `pwd`, `touch`, `mkdir` and `ls`.
 3. [**Saving the project to GitHub**](saving-the-project-to-github.md): Git, the first commit, and the repository on GitHub.
 4. [**Setting up the virtual environment**](setting-up-the-virtual-environment.md): the ignore file, the virtual environment, the two libraries and `requirements.txt`.
+5. [**Getting the API key**](getting-the-api-key.md): the key from Google AI Studio, the `.env` file and its example.
 
 The tools and their versions are listed in [the tech stack](../techstack.md).
