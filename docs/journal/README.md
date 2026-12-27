@@ -10,5 +10,6 @@ This journal records every step of the project, in order: the commands I ran, wh
 4. [**Setting up the virtual environment**](setting-up-the-virtual-environment.md): the ignore file, the virtual environment, the two libraries, `requirements.txt`, and choosing the interpreter in VS Code.
 5. [**Getting the API key**](getting-the-api-key.md): the key from Google AI Studio, the `.env` file and its example.
 6. [**Hello, Gemini**](hello-gemini.md): the first program, which sends one message and prints the reply.
+7. [**The chat loop**](chat-loop.md): a loop that keeps chatting until `/exit`, and why Gemini forgets earlier messages.
 
 The tools and their versions are listed in [the tech stack](../techstack.md).
