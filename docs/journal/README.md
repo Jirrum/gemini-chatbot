@@ -1,0 +1,12 @@
+# Building the Gemini chatbot
+
+This journal records every step of the project, in order: the commands I ran, what each one does, and how I checked that it worked. Start with step 1.
+
+## Steps
+
+1. [**Installing the tools**](installing-the-tools.md): VS Code, Git with Git Bash, and Python.
+2. [**Creating the project files**](creating-the-project-files.md): the README and the docs folders, with `pwd`, `touch`, `mkdir` and `ls`.
+3. [**Saving the project to GitHub**](saving-the-project-to-github.md): Git, the first commit, and the repository on GitHub.
+4. [**Setting up the virtual environment**](setting-up-the-virtual-environment.md): the ignore file, the virtual environment, the two libraries and `requirements.txt`.
+
+The tools and their versions are listed in [the tech stack](../techstack.md).
