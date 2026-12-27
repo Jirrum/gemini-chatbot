@@ -12,5 +12,6 @@ This journal records every step of the project, in order: the commands I ran, wh
 6. [**Hello, Gemini**](hello-gemini.md): the first program, which sends one message and prints the reply.
 7. [**The chat loop**](chat-loop.md): a loop that keeps chatting until `/exit`, and why Gemini forgets earlier messages.
 8. [**Memory**](memory.md): a chat that remembers the conversation while the program runs, with `cp`.
+9. [**Personality**](personality.md): a name and a way of talking, with a system instruction, a multi-line string and f-strings.
 
 The tools and their versions are listed in [the tech stack](../techstack.md).
