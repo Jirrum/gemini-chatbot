@@ -4,6 +4,7 @@
 | ---------------- | ------------------ | -------------------------------------------- | ---------------------------------------------------------------- |
 | Python           | 3.14.3             | A programming language                       | Writing the chatbot                                              |
 | Gemini API       | (website)          | Google's AI model, reached over the internet | Writing the chatbot's replies (free tier)                        |
+| Gemini model     | `gemini-3.5-flash-lite` | The model that writes the replies       | Chosen in each request with `model=`                             |
 | Google AI Studio | (website)          | Google's website for Gemini                  | Getting my API key and checking the current model names          |
 | `google-genai`   | 3.12.0             | Google's official Python library for Gemini  | Sending messages to Gemini and getting the replies               |
 | `python-dotenv`  | 1.2.5              | A small Python library                       | Reading my API key from the `.env` file, so it's not in the code |

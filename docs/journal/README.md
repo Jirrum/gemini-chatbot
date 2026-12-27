@@ -7,7 +7,8 @@ This journal records every step of the project, in order: the commands I ran, wh
 1. [**Installing the tools**](installing-the-tools.md): VS Code, Git with Git Bash, and Python.
 2. [**Creating the project files**](creating-the-project-files.md): the README and the docs folders, with `pwd`, `touch`, `mkdir` and `ls`.
 3. [**Saving the project to GitHub**](saving-the-project-to-github.md): Git, the first commit, and the repository on GitHub.
-4. [**Setting up the virtual environment**](setting-up-the-virtual-environment.md): the ignore file, the virtual environment, the two libraries and `requirements.txt`.
+4. [**Setting up the virtual environment**](setting-up-the-virtual-environment.md): the ignore file, the virtual environment, the two libraries, `requirements.txt`, and choosing the interpreter in VS Code.
 5. [**Getting the API key**](getting-the-api-key.md): the key from Google AI Studio, the `.env` file and its example.
+6. [**Hello, Gemini**](hello-gemini.md): the first program, which sends one message and prints the reply.
 
 The tools and their versions are listed in [the tech stack](../techstack.md).

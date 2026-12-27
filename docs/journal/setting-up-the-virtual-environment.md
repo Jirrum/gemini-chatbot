@@ -95,6 +95,34 @@ I edited the file in VS Code so it lists only the two libraries I chose:
 
 The file is called `requirements.txt` because that's the name Python developers and their tools look for. It's plain text, not Markdown, because pip reads it, not people.
 
+### Telling VS Code to use the virtual environment
+
+When I wrote my first program, VS Code put a wavy line under `dotenv` and showed this warning:
+
+![The Pylance warning: Import "dotenv" could not be resolved](images/vscode-missing-import.png)
+
+**Pylance** is the part of VS Code that checks Python code as I type. It was looking at the Python for my whole computer, which doesn't have `python-dotenv`, instead of the copy in `.venv`, which does. The program still ran, because the terminal uses `.venv`. Only the editor was confused.
+
+I didn't click **Quick Fix** or **Fix**. They can offer to install the library into the Python for the whole computer, which hides the warning but puts the library in the wrong place.
+
+Instead, I pressed `Ctrl + Shift + P` and chose **Python: Select Interpreter**. An **interpreter** is the Python program that runs the code.
+
+![The VS Code command box, with Python: Select Interpreter at the top](images/vscode-select-interpreter-command.png)
+
+The list only showed the Python for my whole computer, marked **Global**. `.venv` wasn't in it:
+
+![The Select Interpreter list, with only the global Python 3.14](images/vscode-select-interpreter-list.png)
+
+So I chose **Enter interpreter path...**, then **Find...**:
+
+![The interpreter path box, with the Find option under it](images/vscode-enter-interpreter-path.png)
+
+In the window that opened, I went to `gemini-chatbot\.venv\Scripts`, chose `python`, and clicked **Select Interpreter**:
+
+![The file window in the .venv Scripts folder, with python selected](images/vscode-find-venv-python.png)
+
+A few seconds later, the wavy line under `dotenv` was gone. VS Code remembers this choice for the project, so I only do it once.
+
 ## How I checked
 
 ```bash
